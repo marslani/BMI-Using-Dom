@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="BMI.css">
+    <script src="script.js" defer></script>
+
+</head>
+<body>
+    
+    
+
+     <!-- Form -->
+      
+      <form onsubmit="calculateBMI(); return false;" class="form">
+        <fieldset>
+             <h1> BMI Calculator</h1>
+        
+<div class="inputs">
+
+        <label for="height">Height (m)</label><br>
+        <input type="number" name="height" id="height" step="0.01" placeholder="Enter Your Height">
+        <br>
+        <br>
+
+
+
+        <label for="weight">Weight (kg)</label><br>
+        <input type="number" name="weight" id="weight" step="0.1" placeholder="Enter Your Weight">
+
+
+<br>
+<br>
+        <button type="submit" class="btn">Calculate BMI</button>
+
+        <div id="result"></div>
+        </div>
+        
+      </fieldset>
+      </form>
+
+    
+</body>
+</html>

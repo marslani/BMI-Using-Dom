@@ -1,0 +1,43 @@
+h1{
+    color: white;
+}
+.form{
+     width: 250px;
+        
+        padding-left: 500px;
+        padding-top: 100px;
+}
+
+
+
+input{
+        padding: 10px;
+        margin-left: 5px;
+        outline: none;
+         border-radius: 15px;
+         background-color: rgba(0, 0, 0, 0.1);
+         box-shadow: inset -3px -3px rgba(0, 0, 0, 0.5);
+         color: rgb(251, 249, 249);
+         font-size: 1rem;
+    }
+    label{
+        margin-left: 20px;
+        font-size: 20px;
+        color: rgb(249, 248, 251);
+        font-weight: bold;
+    }
+
+
+    fieldset{
+        background: url(img3.jpg);
+        height: 300px;
+        border-radius: 15px;
+    
+        
+         
+    }
+
+
+     .btn:hover {
+      background-color: #0056b3;
+    }
